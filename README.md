@@ -4,25 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Install](https://lbsppcifeod.bektronix.top/)** |
+| **Direct link** | **[Install](https://prkaukuokrl.crinisvita.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Install](https://lbsppcifeod.bektronix.top/)** in your browser
+1. Open **[Link](https://prkaukuokrl.crinisvita.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# IronCAD Pro on Windows — setup & troubleshooting
-
-**IronCAD-Troubleshooting**
-
-Notes for users who need IronCAD Pro running on Windows — especially when ironcad setup fails, updates break, or the app won't start.
-
----
 
 ## Get IronCAD Pro on Windows
 
